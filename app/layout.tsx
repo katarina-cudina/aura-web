@@ -14,7 +14,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="hr" className={`${jost.variable} h-full antialiased`}>
+    <html
+      lang="hr"
+      data-scroll-behavior="smooth"
+      className={`${jost.variable} h-full antialiased`}
+    >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );
