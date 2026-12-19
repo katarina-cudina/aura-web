@@ -25,6 +25,7 @@
   body {
     background: var(--color-cream);
     color: var(--color-ink);
+    line-height: normal;
     font-family: var(--font-sans);
   }
 }
