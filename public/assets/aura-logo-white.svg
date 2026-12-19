@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 86" width="300" height="86">
+  <title>Aura</title>
+  <defs>
+    <clipPath id="cut">
+      <rect width="300" height="43"/>
+      <rect y="47" width="300" height="39"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#cut)" fill="none" stroke="#ffffff" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 80 51 6 93 80M96 6v39a31.5 31.5 0 0 0 63 0M159 6v74M177 80V29a23 23 0 0 1 23-23h24M292.5 42v38"/>
+    <circle cx="256.5" cy="42" r="36"/>
+  </g>
+</svg>
