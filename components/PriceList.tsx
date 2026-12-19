@@ -1,3 +1,4 @@
+import CategoryChips from "@/components/CategoryChips";
 import MenuSection from "@/components/MenuSection";
 import { cjenik } from "@/content/cjenik";
 import { site } from "@/content/site";
@@ -13,6 +14,8 @@ export default function PriceList() {
       <div className="mb-[clamp(24px,6vw,40px)] flex flex-col items-center gap-3 text-center">
         <h2 className="text-[13px] font-normal tracking-[0.3em] text-accent uppercase">Cjenik</h2>
       </div>
+
+      <CategoryChips sections={columns.flat()} />
 
       <div className="flex flex-wrap items-start gap-[clamp(20px,5vw,32px)]">
         {columns.map((sections) => (

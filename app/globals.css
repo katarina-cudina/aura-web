@@ -18,6 +18,8 @@
   --color-line-dark: #6b5a4e;
 }
 
+@custom-variant mobile (@media (max-width: 640px));
+
 @theme inline {
   --font-sans: var(--font-jost), system-ui, sans-serif;
 }
