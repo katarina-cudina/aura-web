@@ -1,3 +1,5 @@
+import "@/content/cjenik";
+
 export default function Home() {
   return (
     <main className="flex flex-1 flex-col items-center justify-center gap-3 px-6 text-center">
