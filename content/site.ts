@@ -20,4 +20,9 @@ export const site = {
     instagram: "https://www.instagram.com/caffebarraura",
     maps: "https://maps.app.goo.gl/juHF6FCy4bcb41maA",
   },
+  anchors: {
+    top: "vrh",
+    menu: "cjenik",
+    contact: "kontakt",
+  },
 } as const;

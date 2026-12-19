@@ -1,8 +1,10 @@
 "use client";
 
+import { site } from "@/content/site";
+
 const links = [
-  { href: "#cjenik", label: "Cjenik" },
-  { href: "#kontakt", label: "Kontakt" },
+  { href: `#${site.anchors.menu}`, label: "Cjenik" },
+  { href: `#${site.anchors.contact}`, label: "Kontakt" },
 ];
 
 export default function SiteNav() {
@@ -14,7 +16,7 @@ export default function SiteNav() {
       className="mx-auto flex max-w-[1180px] flex-wrap items-center justify-between gap-4 px-[clamp(20px,5vw,32px)] py-4"
     >
       <a
-        href="#vrh"
+        href={`#${site.anchors.top}`}
         onClick={handleNavClick}
         className="text-[22px] font-light tracking-[0.3em] text-cream no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foam"
       >

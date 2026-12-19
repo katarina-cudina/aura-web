@@ -8,7 +8,7 @@ export default function SiteHeader() {
     <header className="bg-plum text-cream">
       <SiteNav />
       <div
-        id="vrh"
+        id={site.anchors.top}
         className="mx-auto flex max-w-[1180px] flex-col items-center gap-[clamp(24px,6vw,32px)] px-[clamp(20px,5vw,32px)] pt-[clamp(40px,10vw,72px)] pb-[clamp(64px,14vw,104px)] text-center"
       >
         <h1 className="m-0 flex w-full max-w-[clamp(220px,64vw,300px)] flex-col items-stretch gap-[18px] font-normal">
