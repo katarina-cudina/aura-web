@@ -1,6 +1,7 @@
 import CategoryChips from "@/components/CategoryChips";
+import CsvDownloadButton from "@/components/CsvDownloadButton";
 import MenuSection from "@/components/MenuSection";
-import { cjenik } from "@/content/cjenik";
+import { cjenik, priceNote } from "@/content/cjenik";
 import { site } from "@/content/site";
 
 export default function PriceList() {
@@ -30,10 +31,9 @@ export default function PriceList() {
         ))}
       </div>
 
-      <p className="mt-8 text-sm leading-[1.6] text-ink-soft italic">
-        Cijena na {referenceDate} je maloprodajna cijena na taj dan (odnosno na dan stavljanja
-        novog proizvoda u ponudu).
-      </p>
+      <p className="mt-8 text-sm leading-[1.6] text-ink-soft italic">{priceNote(referenceDate)}</p>
+
+      <CsvDownloadButton />
     </main>
   );
 }

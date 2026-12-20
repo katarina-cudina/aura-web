@@ -1,0 +1,133 @@
+{
+  "referenceDate": "10.09.2026.",
+  "columns": [
+    [
+      {
+        "id": "topli",
+        "title": "Topli napitci",
+        "unit": "šalica",
+        "items": [
+          { "name": "Espresso", "price": 1.6, "basePrice": 1.6, "specialSale": "No" },
+          { "name": "Espresso dupli", "price": 2.8, "basePrice": 2.8, "specialSale": "No" },
+          { "name": "Kava s mlijekom", "note": "velika", "csvName": "Kava s mlijekom velika", "price": 1.9, "basePrice": 1.9, "specialSale": "No" },
+          { "name": "Kava s mlijekom", "note": "mala", "csvName": "Kava s mlijekom mala", "price": 1.7, "basePrice": 1.7, "specialSale": "No" },
+          { "name": "Kava sa šlagom", "price": 2.2, "basePrice": 2.2, "specialSale": "No" },
+          { "name": "Bezkofeinska kava", "price": 1.9, "basePrice": 1.9, "specialSale": "No" },
+          { "name": "Bezkofeinska kava s mlijekom", "price": 2, "basePrice": 2, "specialSale": "No" },
+          { "name": "Bijela kava", "price": 2, "basePrice": 2, "specialSale": "No" },
+          { "name": "Čokolada", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Cappuccino", "price": 2, "basePrice": 2, "specialSale": "No" },
+          { "name": "Nescafe", "price": 2, "basePrice": 2, "specialSale": "No" },
+          { "name": "Čaj", "price": 1.8, "basePrice": 1.8, "specialSale": "No" },
+          { "name": "Čaj s medom", "price": 2, "basePrice": 2, "specialSale": "No" },
+          { "name": "Med", "size": "porcija", "price": 0.2, "basePrice": 0.2, "specialSale": "No" },
+          { "name": "Šlag", "size": "porcija", "price": 1, "basePrice": 1, "specialSale": "No" }
+        ]
+      },
+      {
+        "id": "negazirani",
+        "title": "Negazirani sokovi",
+        "items": [
+          { "name": "Jana", "size": "0,33 l", "csvName": "Jana 0,33 l", "price": 2, "basePrice": 2, "specialSale": "No" },
+          { "name": "Jana", "size": "0,75 l", "csvName": "Jana 0,75 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Jana vitamin", "size": "0,33 l", "note": "naranča, limun", "price": 2.9, "basePrice": 2.9, "specialSale": "No" },
+          { "name": "Cedevita", "note": "4 okusa", "price": 2.5, "basePrice": 2.5, "specialSale": "No" },
+          { "name": "Jana ledeni čaj", "size": "0,33 l", "note": "2 okusa", "price": 2.5, "basePrice": 2.5, "specialSale": "No" }
+        ]
+      },
+      {
+        "id": "prirodni",
+        "title": "Prirodni sokovi",
+        "items": [
+          { "name": "Juice nektar naranča", "size": "0,20 l", "price": 2.8, "basePrice": 2.8, "specialSale": "No" },
+          { "name": "Juice ribiz", "size": "0,20 l", "price": 2.8, "basePrice": 2.8, "specialSale": "No" },
+          { "name": "Juice nektar marelica", "size": "0,20 l", "price": 2.8, "basePrice": 2.8, "specialSale": "No" },
+          { "name": "Juice nektar jabuka", "size": "0,20 l", "price": 2.8, "basePrice": 2.8, "specialSale": "No" }
+        ]
+      },
+      {
+        "id": "presani",
+        "title": "Hladno prešani sokovi",
+        "items": [
+          { "name": "Orange Boost", "size": "0,40 l", "price": 3.5, "basePrice": 3.5, "specialSale": "No" },
+          { "name": "Fresh Lemon", "size": "0,40 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Sunrise", "size": "0,40 l", "note": "naranča, jabuka, mrkva", "price": 3.5, "basePrice": 3.5, "specialSale": "No" },
+          { "name": "Aura mix", "size": "0,40 l", "note": "cikla, mrkva, naranča, đumbir", "price": 4.5, "basePrice": 4.5, "specialSale": "No" }
+        ]
+      },
+      {
+        "id": "pivo",
+        "title": "Pivo",
+        "items": [
+          { "name": "Ožujsko", "size": "0,33 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Karlovačko", "size": "0,50 l", "price": 4, "basePrice": 4, "specialSale": "No" },
+          { "name": "Heineken", "size": "0,33 l", "price": 3.5, "basePrice": 3.5, "specialSale": "No" },
+          { "name": "Pan", "size": "0,33 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Franziskaner", "size": "0,50 l", "price": 4, "basePrice": 4, "specialSale": "No" }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "gazirani",
+        "title": "Gazirani sokovi",
+        "items": [
+          { "name": "Coca Cola", "size": "0,25 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Coca Cola Zero", "size": "0,25 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Cockta", "size": "0,33 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Fanta", "size": "0,25 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Pipi", "size": "0,25 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Schweppes Bitter Lemon", "size": "0,25 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Schweppes Tangerina", "size": "0,25 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Schweppes Tonic", "size": "0,25 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Sprite", "size": "0,25 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Jamnica", "size": "0,33 l", "note": "mala", "csvName": "Jamnica mala 0,33 l", "price": 2.5, "basePrice": 2.5, "specialSale": "No" },
+          { "name": "Jamnica", "size": "0,75 l", "note": "velika", "csvName": "Jamnica velika 0,75 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Jamnica naranča", "size": "0,33 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Jamnica limun", "size": "0,33 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Jamnica Sensation", "size": "0,25 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Hidra", "size": "0,50 l", "note": "limun, naranča", "price": 3.5, "basePrice": 3.5, "specialSale": "No" },
+          { "name": "Limunska trava", "size": "0,25 l", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Red Bull", "size": "0,25 l", "price": 3.5, "basePrice": 3.5, "specialSale": "No" },
+          { "name": "Somersby", "size": "0,33 l", "note": "jabuka, borovnica", "price": 3.5, "basePrice": 3.5, "specialSale": "No" }
+        ]
+      },
+      {
+        "id": "vina",
+        "title": "Vina",
+        "unit": "boca",
+        "items": [
+          { "name": "Kujundžuša Jerković", "size": "0,75 l", "price": 22, "basePrice": 22, "specialSale": "No" },
+          { "name": "Rose od Trnjka", "size": "0,75 l", "price": 24, "basePrice": 24, "specialSale": "No" },
+          { "name": "Mračaj", "size": "0,75 l", "note": "Merlot i Trnjak (crno)", "price": 30, "basePrice": 30, "specialSale": "No" }
+        ]
+      },
+      {
+        "id": "zestoka",
+        "title": "Žestoka pića",
+        "unit": "0,03 l",
+        "items": [
+          { "name": "Antique", "price": 2.7, "basePrice": 2.7, "specialSale": "No" },
+          { "name": "Orahovac", "price": 2.5, "basePrice": 2.5, "specialSale": "No" },
+          { "name": "Pelinkovac", "price": 2.5, "basePrice": 2.5, "specialSale": "No" },
+          { "name": "Rum", "price": 2.5, "basePrice": 2.5, "specialSale": "No" },
+          { "name": "Teranino", "price": 2.7, "basePrice": 2.7, "specialSale": "No" },
+          { "name": "Višnja", "price": 2.7, "basePrice": 2.7, "specialSale": "No" },
+          { "name": "Vodka Old Pilot’s", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Grey Goose", "price": 5.5, "basePrice": 5.5, "specialSale": "No" },
+          { "name": "Johnnie Walker", "note": "red", "csvName": "Johnnie Walker red", "price": 2.7, "basePrice": 2.7, "specialSale": "No" },
+          { "name": "Johnnie Walker", "note": "black", "csvName": "Johnnie Walker black", "price": 4, "basePrice": 4, "specialSale": "No" },
+          { "name": "Jack Daniel’s", "price": 3.5, "basePrice": 3.5, "specialSale": "No" },
+          { "name": "Jägermeister", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Chivas", "price": 4.5, "basePrice": 4.5, "specialSale": "No" },
+          { "name": "Stock", "price": 2.5, "basePrice": 2.5, "specialSale": "No" },
+          { "name": "Gin Mare", "price": 5, "basePrice": 5, "specialSale": "No" },
+          { "name": "Tequila", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Medica", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Badel black", "price": 3, "basePrice": 3, "specialSale": "No" },
+          { "name": "Badel red", "price": 3, "basePrice": 3, "specialSale": "No" }
+        ]
+      }
+    ]
+  ]
+}
