@@ -7,10 +7,13 @@ export const site = {
     street: "Ulica Franje Tuđmana 15",
     city: "Cista Provo",
     country: "Hrvatska",
+    countryCode: "HR",
   },
   openingHours: {
     days: "Ponedjeljak – nedjelja",
     hours: "06:00 – 00:00",
+    opens: "06:00",
+    closes: "23:59",
   },
   company: {
     name: "Sorelle La Karla d.o.o.",
