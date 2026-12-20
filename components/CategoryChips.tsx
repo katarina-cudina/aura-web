@@ -1,4 +1,4 @@
-import type { MenuSection } from "@/content/cjenik";
+import type { MenuSection } from "@/content/pricelist";
 
 type CategoryChipsProps = {
   sections: Pick<MenuSection, "id" | "title">[];

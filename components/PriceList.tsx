@@ -1,7 +1,7 @@
 import CategoryChips from "@/components/CategoryChips";
 import CsvDownloadButton from "@/components/CsvDownloadButton";
 import MenuSection from "@/components/MenuSection";
-import { cjenik, priceNote } from "@/content/cjenik";
+import { cjenik, priceNote } from "@/content/pricelist";
 import { site } from "@/content/site";
 
 export default function PriceList() {

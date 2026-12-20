@@ -1,5 +1,5 @@
 import MenuRow from "@/components/MenuRow";
-import type { MenuItem, MenuSection as MenuSectionData } from "@/content/cjenik";
+import type { MenuItem, MenuSection as MenuSectionData } from "@/content/pricelist";
 
 type MenuSectionProps = {
   section: MenuSectionData;

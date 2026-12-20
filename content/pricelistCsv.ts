@@ -1,4 +1,4 @@
-import { cjenik, csvName, formatAmount, type Cjenik } from "@/content/cjenik";
+import { cjenik, csvName, formatAmount, type Cjenik } from "@/content/pricelist";
 
 const header = [
   "naziv",
@@ -8,7 +8,7 @@ const header = [
   "datum_sidrene_cijene",
 ];
 
-export function cjenikCsv(data: Cjenik = cjenik): string {
+export function pricelistCsv(data: Cjenik = cjenik): string {
   const items = data.columns.flat().flatMap((section) => section.items);
   const anchorDate = data.referenceDate.replace(/\.$/, "");
 

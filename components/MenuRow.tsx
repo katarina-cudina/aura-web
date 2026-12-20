@@ -1,4 +1,4 @@
-import { formatPrice, type MenuItem } from "@/content/cjenik";
+import { formatPrice, type MenuItem } from "@/content/pricelist";
 
 type MenuRowProps = {
   item: MenuItem;
