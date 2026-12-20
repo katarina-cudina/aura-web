@@ -1,5 +1,3 @@
-"use client";
-
 import { site } from "@/content/site";
 
 const links = [
@@ -8,8 +6,6 @@ const links = [
 ];
 
 export default function SiteNav() {
-  function handleNavClick() {}
-
   return (
     <nav
       aria-label="Glavna navigacija"
@@ -17,7 +13,6 @@ export default function SiteNav() {
     >
       <a
         href={`#${site.anchors.top}`}
-        onClick={handleNavClick}
         className="text-[22px] font-light tracking-[0.3em] text-cream no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foam"
       >
         AURA
@@ -27,7 +22,6 @@ export default function SiteNav() {
           <a
             key={link.href}
             href={link.href}
-            onClick={handleNavClick}
             className="py-3 text-foam no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foam"
           >
             {link.label}
