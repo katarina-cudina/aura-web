@@ -17,17 +17,17 @@ export default function SiteFooter() {
               href={links.maps}
               target="_blank"
               rel="noopener noreferrer"
-              className={`group flex gap-2 text-foam ${focusRing}`}
+              className={`flex flex-col gap-2 text-foam underline decoration-line-dark underline-offset-4 hover:decoration-foam ${focusRing}`}
             >
-              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="mt-[3px] flex-none">
-                <path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z" />
-                <circle cx="12" cy="9.5" r="2.5" />
-              </svg>
-              <span className="flex flex-col gap-2 underline decoration-line-dark underline-offset-4 group-hover:decoration-foam">
+              <span className="flex gap-1.5">
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="mt-[3px] -ml-[3px] flex-none">
+                  <path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z" />
+                  <circle cx="12" cy="9.5" r="2.5" />
+                </svg>
                 <span>{address.street}</span>
-                <span>
-                  {address.city}, {address.country}
-                </span>
+              </span>
+              <span>
+                {address.city}, {address.country}
               </span>
             </a>
           </div>
