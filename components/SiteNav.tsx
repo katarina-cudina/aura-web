@@ -1,10 +1,5 @@
 import { site } from "@/content/site";
 
-const links = [
-  { href: `#${site.anchors.menu}`, label: "Cjenik" },
-  { href: `#${site.anchors.contact}`, label: "Kontakt" },
-];
-
 export default function SiteNav() {
   return (
     <nav
@@ -17,17 +12,12 @@ export default function SiteNav() {
       >
         AURA
       </a>
-      <div className="flex flex-wrap gap-[clamp(20px,5vw,28px)] text-[14px] tracking-[0.18em] uppercase">
-        {links.map((link) => (
-          <a
-            key={link.href}
-            href={link.href}
-            className="py-3 text-foam no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foam"
-          >
-            {link.label}
-          </a>
-        ))}
-      </div>
+      <a
+        href={`#${site.anchors.contact}`}
+        className="py-3 text-[14px] tracking-[0.18em] text-foam uppercase no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-foam"
+      >
+        Kontakt
+      </a>
     </nav>
   );
 }
