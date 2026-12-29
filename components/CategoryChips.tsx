@@ -6,8 +6,11 @@ type CategoryChipsProps = {
 
 export default function CategoryChips({ sections }: CategoryChipsProps) {
   return (
-    <nav aria-label="Kategorije cjenika" className="mb-[clamp(32px,8vw,56px)]">
-      <ul className="flex flex-wrap justify-center gap-2 mobile:-mx-[clamp(16px,4vw,32px)] mobile:snap-x mobile:snap-proximity mobile:scroll-px-4 mobile:flex-nowrap mobile:justify-start mobile:overflow-x-auto mobile:px-[clamp(16px,4vw,32px)] mobile:pb-1 mobile:[scrollbar-width:none] mobile:[&::-webkit-scrollbar]:hidden">
+    <nav
+      aria-label="Kategorije cjenika"
+      className="mb-[clamp(32px,8vw,56px)] mobile:sticky mobile:top-0 mobile:z-10 mobile:-mx-[clamp(16px,4vw,32px)] mobile:-mt-2 mobile:mb-[calc(clamp(32px,8vw,56px)-4px)] mobile:bg-cream mobile:py-2 mobile:after:pointer-events-none mobile:after:absolute mobile:after:inset-x-0 mobile:after:top-full mobile:after:h-4 mobile:after:bg-linear-to-b mobile:after:from-cream mobile:after:to-transparent"
+    >
+      <ul className="flex flex-wrap justify-center gap-2 mobile:snap-x mobile:snap-proximity mobile:scroll-px-4 mobile:flex-nowrap mobile:justify-start mobile:overflow-x-auto mobile:px-[clamp(16px,4vw,32px)] mobile:[scrollbar-width:none] mobile:[&::-webkit-scrollbar]:hidden">
         {sections.map((section) => (
           <li key={section.id} className="flex-none mobile:snap-start">
             <a

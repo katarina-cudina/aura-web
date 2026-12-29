@@ -17,7 +17,7 @@ export default function MenuSection({ section, referenceDate }: MenuSectionProps
     <section
       id={section.id}
       aria-labelledby={titleId}
-      className="scroll-mt-4 rounded-[14px] border border-line bg-card px-[clamp(16px,4.5vw,32px)] pt-[clamp(20px,5vw,28px)] pb-[clamp(12px,3vw,20px)]"
+      className="scroll-mt-4 mobile:scroll-mt-[76px] rounded-[14px] border border-line bg-card px-[clamp(16px,4.5vw,32px)] pt-[clamp(20px,5vw,28px)] pb-[clamp(12px,3vw,20px)]"
     >
       <div className="flex items-baseline justify-between gap-3 border-b-2 border-accent pb-3">
         <h3
