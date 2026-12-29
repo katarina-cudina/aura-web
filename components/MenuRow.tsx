@@ -30,7 +30,7 @@ export default function MenuRow({ item, quantity, referenceDate }: MenuRowProps)
         <span className="text-base font-medium whitespace-nowrap tabular-nums leading-[normal]">
           {formatPrice(price)}
         </span>
-        <span className="text-xs leading-[1.35] whitespace-nowrap text-muted tabular-nums">
+        <span className="pr-0.5 text-xs leading-[1.35] tracking-tight whitespace-nowrap text-muted italic tabular-nums">
           Cijena na {referenceDate}: {formatPrice(basePrice)}
         </span>
       </div>
