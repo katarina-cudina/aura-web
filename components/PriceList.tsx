@@ -16,7 +16,7 @@ export default function PriceList() {
         <h2 className="text-[13px] font-normal tracking-[0.3em] text-accent uppercase">Cjenik</h2>
       </div>
 
-      <CategoryChips sections={columns.flat()} />
+      <CategoryChips sections={columns.flat().map(({ id, title }) => ({ id, title }))} />
 
       <div className="flex flex-wrap items-start gap-[clamp(20px,5vw,32px)]">
         {columns.map((sections) => (
